@@ -4,6 +4,15 @@ Code, run outputs and analysis.
 
 An audit of plug-in module gains, protocol freedom and run-to-run noise for YOLO11n on BDD100K and UA-DETRAC.
 
+## Authors
+- Rashedul Arefin Ifty, Department of Computer Science, Graduate School of Science and Technology, University of Tsukuba, Tsukuba, Ibaraki, Japan
+- Nasif Shahriar Ifaz, Department of Computer Science and Engineering, Military Institute of Science and Technology (MIST), Dhaka, Bangladesh
+- Fatema Mostafa Tarin, Centre for Advanced Mechanical and Green Technology, and Centre of Excellence for Robotics and Sensing Technologies, Faculty of Engineering and Technology, Multimedia University, Melaka, Malaysia
+- Ekramul Haque Tusher, Faculty of Computing, Universiti Malaysia Pahang Al-Sultan Abdullah, Pekan, Pahang, Malaysia
+- Yasothei Suppiah, Centre for Advanced Mechanical and Green Technology, and Centre of Excellence for Robotics and Sensing Technologies, Faculty of Engineering and Technology, Multimedia University, Melaka, Malaysia (corresponding author, yasothei.suppiah@mmu.edu.my)
+
+To cite this repository, use the metadata in `CITATION.cff` (GitHub shows it under "Cite this repository").
+
 ## Minimum detectable effect calculator
 How large must a gain be before your seeds can detect it? `tools/mde_calculator.py` takes the seed-to-seed SD of your metric (or one of the noise floors measured here) and reports, for each number of seeds per arm, the significance cutoff, the minimum detectable effect (80% power, exact noncentral t), and the expected inflation from reporting the best of n seeds. With `--delta` it also gives the seeds per arm needed to detect that gain.
 ```

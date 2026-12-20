@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: A Multi-Seed Statistical Audit of Attention and Fusion Modules in YOLO Detectors for Autonomous Vehicle Perception"
+type: software
+license: MIT
+repository-code: https://github.com/RashedIfty/yolo-gain-audit
+authors:
+  - given-names: "Rashedul Arefin"
+    family-names: "Ifty"
+    affiliation: "Department of Computer Science, Graduate School of Science and Technology, University of Tsukuba, Tsukuba, Ibaraki, Japan"
+    email: "r.a.ifty2001@gmail.com"
+  - given-names: "Nasif Shahriar"
+    family-names: "Ifaz"
+    affiliation: "Department of Computer Science and Engineering, Military Institute of Science and Technology (MIST), Dhaka, Bangladesh"
+    email: "ifaz1473@gmail.com"
+  - given-names: "Fatema Mostafa"
+    family-names: "Tarin"
+    affiliation: "Centre for Advanced Mechanical and Green Technology, and Centre of Excellence for Robotics and Sensing Technologies, Faculty of Engineering and Technology, Multimedia University, Melaka, Malaysia"
+    email: "f.m.tarin.cse@gmail.com"
+  - given-names: "Ekramul Haque"
+    family-names: "Tusher"
+    affiliation: "Faculty of Computing, Universiti Malaysia Pahang Al-Sultan Abdullah, Pekan, Pahang, Malaysia"
+    email: "ekramulhaquetusher@gmail.com"
+  - given-names: "Yasothei"
+    family-names: "Suppiah"
+    affiliation: "Centre for Advanced Mechanical and Green Technology, and Centre of Excellence for Robotics and Sensing Technologies, Faculty of Engineering and Technology, Multimedia University, Melaka, Malaysia"
+    email: "yasothei.suppiah@mmu.edu.my"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25434119
+    description: "Per-image predictions of every training run (Zenodo)"
+keywords:
+  - autonomous vehicles
+  - data leakage
+  - object detection
+  - random seed
+  - reproducibility
+  - statistical power
+  - YOLO
