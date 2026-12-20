@@ -31,21 +31,36 @@ def ids():
            {("frame", a): pick("detrac_frame", a, ("leakage",)) for a in ARMS}
 
 
+CLASSES = ["car", "bus", "van", "others"]
+EXCL = 3   # sensitivity analysis: the rare class 'others' (few boxes, few sequences) left out of the class average
+
+
+def _scores(table, w):
+    """[mAP, mAP without 'others', AP per class] in points; a class without ground truth under w is NaN and skipped."""
+    m, aps = table.map(w, return_per_class=True)
+    aps = np.asarray(aps, float)
+    return np.r_[100 * m, 100 * np.nanmean(np.delete(aps, EXCL)), 100 * aps]
+
+
 def _point(w_seq, w_frame, I, g):
-    """Mean mAP (points) per (split, arm) under the given frame weights; seeds resampled if g is given."""
+    """Mean scores per (split, arm) under the given frame weights; seeds resampled if g is given."""
     out = {}
     for (split, arm), runs in I.items():
         sel = runs if g is None else g.choice(runs, len(runs), replace=True)
         w = w_seq if split == "seq" else w_frame
-        out[(split, arm)] = 100 * float(np.mean([_T[r].map(w) for r in sel]))
+        out[(split, arm)] = np.nanmean([_scores(_T[r], w) for r in sel], axis=0)
     return out
 
 
 def _summ(m):
-    d = {a: m[("frame", a)] - m[("seq", a)] for a in ARMS}                       # leakage inflation per arm
-    d |= {f"{a}_effect_seq": m[("seq", a)] - m[("seq", "baseline")] for a in ARMS[1:]}
-    d |= {f"{a}_effect_frame": m[("frame", a)] - m[("frame", "baseline")] for a in ARMS[1:]}
-    d |= {f"{a}_effect_shift": d[f"{a}_effect_frame"] - d[f"{a}_effect_seq"] for a in ARMS[1:]}
+    d = {}
+    for j, suf in enumerate(["", "_no_others"] + [f"_class_{c}" for c in CLASSES]):
+        x = {k: float(v[j]) for k, v in m.items()}
+        d |= {f"{a}{suf}": x[("frame", a)] - x[("seq", a)] for a in ARMS}                       # leakage inflation per arm
+        if j < 2:
+            d |= {f"{a}_effect_seq{suf}": x[("seq", a)] - x[("seq", "baseline")] for a in ARMS[1:]}
+            d |= {f"{a}_effect_frame{suf}": x[("frame", a)] - x[("frame", "baseline")] for a in ARMS[1:]}
+            d |= {f"{a}_effect_shift{suf}": d[f"{a}_effect_frame{suf}"] - d[f"{a}_effect_seq{suf}"] for a in ARMS[1:]}
     return d
 
 
@@ -75,7 +90,7 @@ def main(B, workers):
     per = -(-B // workers)
     with ProcessPoolExecutor(workers, mp_context=mp.get_context("fork")) as ex:
         parts = [x for p in ex.map(_replicates, [(20261222 + 97 * i, per, I) for i in range(workers)]) for x in p][:B]
-    ci = {k: [float(q) for q in np.quantile([r[k] for r in parts], [0.025, 0.975])] for k in est}
+    ci = {k: [float(q) for q in np.nanquantile([r[k] for r in parts], [0.025, 0.975])] for k in est}
     res = dict(B=B, n_common_frames=int(len(common)), n_sequences=int(len(seqs)),
                n_runs={f"{s}_{a}": len(v) for (s, a), v in I.items()}, estimate=est, ci=ci)
     OUT.parent.mkdir(parents=True, exist_ok=True); json.dump(res, open(OUT, "w"), indent=1)
