@@ -103,16 +103,27 @@ for a, ds, l in zip(axes, ("bdd", "detrac"), "ab"):
     a.set_title(f"({l}) {DSN[ds]}: all freedoms together {R['nullgain'][ds]['all'][0]:+.2f} points")
 save(fig, "fig5_nullgain")
 
-# Fig 6: leakage
-fig, a = plt.subplots(figsize=(0.75 * W, 2.7))
+# Fig 6: leakage. (a) each split scored on its own test set; (b) inflation on the frames that both test sets share
+fig, (a, b) = plt.subplots(1, 2, figsize=(W, 2.7), gridspec_kw=dict(width_ratios=[1.15, 1]))
 lk = {k: v for k, v in R["leakage"].items() if isinstance(v, dict)}
 x = np.arange(len(lk))
 a.bar(x - 0.19, [v["seq"] for v in lk.values()], 0.38, color=GREY, label="sequence split")
 a.bar(x + 0.19, [v["frame"] for v in lk.values()], 0.38, color=NEG, label="frame-random split")
 for i, v in enumerate(lk.values()):
     a.text(i + 0.19, v["frame"] + 0.5, f"+{v['delta']:.1f}", ha="center", fontsize=8, fontweight="bold")
-a.set_xticks(x); a.set_xticklabels([NAMES[k] for k in lk]); a.set_ylabel("UA-DETRAC mAP50-95"); a.set_ylim(50, 90)
-a.legend(frameon=False, loc="upper left", ncol=2)
+a.set_xticks(x); a.set_xticklabels([NAMES[k] for k in lk]); a.set_ylabel("UA-DETRAC mAP50-95"); a.set_ylim(50, 92)
+a.legend(frameon=False, loc="upper left", ncol=2, fontsize=7.5); a.set_title("(a) own test sets", fontsize=9)
+LSF = ROOT / "results/final/leak_sameframes.json"
+if LSF.exists():
+    ls = json.load(open(LSF)); arms = [k for k in lk if k in ls["estimate"]]
+    est = [ls["estimate"][k] for k in arms]; lo = [ls["ci"][k][0] for k in arms]; hi = [ls["ci"][k][1] for k in arms]
+    b.bar(np.arange(len(arms)), est, 0.5, color=NEG, yerr=[np.subtract(est, lo), np.subtract(hi, est)], capsize=3, ecolor=INK, error_kw=dict(lw=0.8))
+    b.scatter(np.arange(len(arms)), [lk[k]["delta"] for k in arms], marker="_", s=260, color=INK, zorder=3, label="own test sets (a)")
+    for i, e in enumerate(est): b.text(i + 0.3, e, f"+{e:.1f}", va="center", fontsize=8, fontweight="bold")
+    b.set_xticks(np.arange(len(arms))); b.set_xticklabels([NAMES[k] for k in arms]); b.set_ylim(0, 24)
+    b.set_ylabel("inflation (points)"); b.legend(frameon=False, loc="upper right", fontsize=7.5)
+    b.set_title(f"(b) {ls['n_common_frames']} identical test frames", fontsize=9)
+fig.tight_layout()
 save(fig, "fig6_leakage")
 
 # Fig 7: fork estimator
