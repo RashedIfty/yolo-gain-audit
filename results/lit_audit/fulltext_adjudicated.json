@@ -1,0 +1,842 @@
+[
+{
+"id": "https://openalex.org/W7161565051",
+"doi": "https://doi.org/10.3390/technologies14050306",
+"title": "IISD-YOLO: Infrared Detection of Insulator Strings for Transmission Lines Based on Improved YOLOv11",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4414602636",
+"doi": "https://doi.org/10.1038/s41598-025-18469-x",
+"title": "An improved lightweight algorithm for traffic sign detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4401887491",
+"doi": "https://doi.org/10.1007/s44196-024-00632-3",
+"title": "Small Object Detection in UAV Images Based on YOLOv8n",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4411607318",
+"doi": "https://doi.org/10.3390/app15137014",
+"title": "An Improved Lightweight Model for Defect Detection on Paths in Images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4405266288",
+"doi": "https://doi.org/10.32604/cmc.2024.058474",
+"title": "Enhanced Multi-Scale Object Detection Algorithm for Foggy Traffic Scenarios",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4406415742",
+"doi": "https://doi.org/10.1109/access.2025.3529873",
+"title": "YOLO-UP: A High-Throughput Pest Detection Model for Dense Cotton Crops Utilizing UAV-Captured Visible Light Imagery",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4414647325",
+"doi": "https://doi.org/10.1109/access.2025.3616182",
+"title": "Mamba*YOLO: Lightweight and Accurate Object Detection via Regional Attention With Gated Enhancement",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4416098002",
+"doi": "https://doi.org/10.1007/s11760-025-04932-9",
+"title": "SD-YOLO: A lightweight and high-performance deep model for small and dense object detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4415221784",
+"doi": "https://doi.org/10.63313/jcsft.9014",
+"title": "A High-Precision Object Detection Algorithm for UAV Aerial Images: WI-YOLO",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4407658757",
+"doi": "https://doi.org/10.3390/app15042039",
+"title": "RPS-YOLO: A Recursive Pyramid Structure-Based YOLO Network for Small Object Detection in Unmanned Aerial Vehicle Scenarios",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4416722474",
+"doi": "https://doi.org/10.54691/785f7j20",
+"title": "An Improved YOLOv8-Based Vehicle Detection Algorithm for Complex Traffic Scenes",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7167697895",
+"doi": "https://doi.org/10.23977/jaip.2026.090115",
+"title": "An RSPD-ECA-Enhanced YOLO Detector and Vision-Language Collaborative Assessment Framework for Traffic Accident Video Understanding",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4410245860",
+"doi": "https://doi.org/10.12677/jsta.2025.133023",
+"title": "Research on Obstacle Detection in Complex Road Conditions Based on OSTD-YOLO",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7155391035",
+"doi": "https://doi.org/10.3390/s26092621",
+"title": "RMP-YOLO: Robust Multi-Scale Pedestrian Detection for Dense Scenarios",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4399299766",
+"doi": "https://doi.org/10.3390/math12111728",
+"title": "CSD-YOLO: A Ship Detection Algorithm Based on a Deformable Large Kernel Attention Mechanism",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7167594390",
+"doi": "https://doi.org/10.1007/s11760-026-05760-1",
+"title": "Design of an efficient object detection algorithm for traffic accident recognition",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4410819089",
+"doi": "https://doi.org/10.3390/app15116018",
+"title": "TCE-YOLOv5: Lightweight Automatic Driving Object Detection Algorithm Based on YOLOv5",
+"auto": true,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4399850700",
+"doi": "https://doi.org/10.3390/electronics13122413",
+"title": "Road Surface Defect Detection Algorithm Based on YOLOv8",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4408488643",
+"doi": "https://doi.org/10.1038/s41598-025-93667-1",
+"title": "An efficient algorithm for pedestrian fall detection in various image degradation scenarios based on YOLOv8n",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4412150964",
+"doi": "https://doi.org/10.1038/s41598-025-02877-0",
+"title": "DSF-YOLO for robust multiscale traffic sign detection under adverse weather conditions",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4411739911",
+"doi": "https://doi.org/10.61784/wjer3031",
+"title": "IMPROVING SMALL FIRE TARGET DETECTION IN UAV IMAGERY: AN ENHANCED RT-DETR WITH MULTI-SCALE FUSION AND EXPERT ROUTING",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7154586636",
+"doi": "https://doi.org/10.55041/ijsrem59980",
+"title": "ENHANCED YOLO FOR REAL-TIME MULTI-SCALE TRAFFIC DETECTION UNDER HAZE CONDITIONS",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4400202619",
+"doi": "https://doi.org/10.3390/rs16132416",
+"title": "Detection Based on Semantics and a Detail Infusion Feature Pyramid Network and a Coordinate Adaptive Spatial Feature Fusion Mechanism Remote Sensing Small Object Detector",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7128591120",
+"doi": "https://doi.org/10.3390/s26041138",
+"title": "YOLO-Night: Lighting the Path for Autonomous Vehicles with Robust Nighttime Perception",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4404371014",
+"doi": "https://doi.org/10.1109/access.2024.3498057",
+"title": "YOLO-TS: A Lightweight YOLO Model for Traffic Sign Detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7166686066",
+"doi": "https://doi.org/10.1038/s44304-026-00224-5",
+"title": "UFD-YOLO: a lightweight multi-reference model for urban flood risk level detection from surveillance images",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4405979003",
+"doi": "https://doi.org/10.31272/jeasd.2682",
+"title": "Improving Tiny Object Detection in Aerial Images with Yolov5",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4400111306",
+"doi": "https://doi.org/10.1109/access.2024.3420730",
+"title": "Enhanced Small Drone Detection Using Optimized YOLOv8 With Attention Mechanisms",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4393241348",
+"doi": "https://doi.org/10.1109/access.2024.3382245",
+"title": "SatDetX-YOLO: A More Accurate Method for Vehicle Target Detection in Satellite Remote Sensing Imagery",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7131632551",
+"doi": "https://doi.org/10.3390/jmse14050433",
+"title": "Effectiveness of Attention Mechanisms in YOLOv8 for Maritime Vessel Detection",
+"auto": true,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7164337761",
+"doi": "https://doi.org/10.1109/access.2026.3702767",
+"title": "MST-YOLO: A Multi-Scale Feature Fusion-Based YOLOv8 for Small-Target Detection in UAV Aerial Images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7160216250",
+"doi": "https://doi.org/10.65102/is2026411",
+"title": "Deep Learning Based Target Detection in UAV Images-Drone-YOLO Algorithm",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4416409796",
+"doi": "https://doi.org/10.1038/s41598-025-24854-3",
+"title": "A lightweight improved YOLOv8 method for intelligent detection of pine wilt disease",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4399890184",
+"doi": "https://doi.org/10.3390/drones8070276",
+"title": "Lightweight and Efficient Tiny-Object Detection Based on Improved YOLOv8n for UAV Aerial Images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4403080156",
+"doi": "https://doi.org/10.5391/ijfis.2024.24.3.194",
+"title": "Features Exploitation of YOLOv5-Based Freeze Backbone for Performance Improvement of UAV Object Detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4414205157",
+"doi": "https://doi.org/10.3390/info16090798",
+"title": "CPB-YOLOv8: An Enhanced Multi-Scale Traffic Sign Detector for Complex Road Environment",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7159762658",
+"doi": "https://doi.org/10.3934/math.2026494",
+"title": "DV-YOLO: a deep learning framework for small-object detection in UAV-based remote sensing imagery with applications to smart logistics",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7171647046",
+"doi": "https://doi.org/10.12677/airr.2026.154097",
+"title": "Edge-Enhanced and Content-Aware Feature Reconstruction for Road Object Detection in Adverse Weather",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7159836683",
+"doi": "https://doi.org/10.5281/zenodo.19956208",
+"title": "Vision-Based Surveillance for Malpractice Detection: An Analysis of Pose Estimation and Object Detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7169796283",
+"doi": "https://doi.org/10.3390/su18147331",
+"title": "YOLO-MR: An Efficient Forest Fire Detection Framework with Lightweight Design for UAV-Based Sustainable Intelligent Forestry Monitoring",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4410214973",
+"doi": "https://doi.org/10.1007/s40747-025-01901-0",
+"title": "MLK-TR: a Multi-branch Large Kernel TRansformer for UAV-based images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7124293969",
+"doi": "https://doi.org/10.1038/s41598-026-35743-8",
+"title": "YOLO11-WLBS: an efficient model for pavement defect detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4411362648",
+"doi": "https://doi.org/10.1371/journal.pone.0324700",
+"title": "MDCFVit-YOLO: A model for nighttime infrared small target vehicle and pedestrian detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4392460297",
+"doi": "https://doi.org/10.3390/f15030483",
+"title": "Research on a Real-Time Monitoring System for Campus Woodland Fires via Deep Learning",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4413313656",
+"doi": "https://doi.org/10.3390/s25165106",
+"title": "YOLO-FFRD: Dynamic Small-Scale Pedestrian Detection Algorithm Based on Feature Fusion and Rediffusion Structure",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4413134100",
+"doi": "https://doi.org/10.3390/eng6080196",
+"title": "Ghost-YOLO-GBH: A Lightweight Framework for Robust Small Traffic Sign Detection via GhostNet and Bidirectional Multi-Scale Feature Fusion",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4410537900",
+"doi": "https://doi.org/10.1109/access.2025.3569101",
+"title": "License Plate Recognition for Smart Construction Sites Based on GMH-YOLO",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7214180638",
+"doi": "https://doi.org/10.1371/journal.pone.0359334",
+"title": "LHR-YOLO: A SAR small-target ship detection method based on improved YOLO11",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4396827763",
+"doi": "https://doi.org/10.5194/isprs-archives-xlviii-1-2024-727-2024",
+"title": "Soybean seedling detection and counting from UAV images based on an improved YOLOv8 Network",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7165643661",
+"doi": "https://doi.org/10.3390/electronics15122741",
+"title": "MV3-YOLO: A MobileNetV3-Based Lightweight Variant of YOLO for Efficient Object Detection",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4396214760",
+"doi": "https://doi.org/10.1109/access.2024.3394693",
+"title": "TTD-YOLO: A Real-Time Traffic Target Detection Algorithm Based on YOLOV5",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7128786261",
+"doi": "https://doi.org/10.3390/math14040663",
+"title": "FDE-YOLO: An Improved Algorithm for Small Target Detection in UAV Images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4393987898",
+"doi": "https://doi.org/10.3390/s24072302",
+"title": "PDT-YOLO: A Roadside Object-Detection Algorithm for Multiscale and Occluded Targets",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4415388018",
+"doi": "https://doi.org/10.1007/s10462-025-11364-x",
+"title": "Research on a distributed strategy for UAV detection and tracking of specific targets",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4404970825",
+"doi": "https://doi.org/10.3390/app142311257",
+"title": "Improved Algorithm for Vehicle Bottom Safety Detection Based on YOLOv8n: PSP-YOLO",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4392593326",
+"doi": "https://doi.org/10.3389/fenrg.2024.1269528",
+"title": "A bolt defect detection method for transmission lines based on improved YOLOv5",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4417120309",
+"doi": "https://doi.org/10.3390/s25247449",
+"title": "IFD-YOLO: A Lightweight Infrared Sensor-Based Detector for Small UAV Targets",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4403332093",
+"doi": "https://doi.org/10.1109/jstars.2024.3478333",
+"title": "Detection of Pine Wilt Disease Using AAV Remote Sensing With an Improved YOLO Model",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7154600110",
+"doi": "https://doi.org/10.1038/s41598-026-47703-3",
+"title": "High-precision pothole detection using the ECC-YOLO network with deformable convolution and attention mechanisms",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4404932199",
+"doi": "https://doi.org/10.3390/app142311175",
+"title": "Development of Artificial Intelligent-Based Methodology to Prepare Input for Estimating Vehicle Emissions",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4405584856",
+"doi": "https://doi.org/10.1007/s40747-024-01687-7",
+"title": "A UAV perspective based lightweight target detection and tracking algorithm for intelligent transportation",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4405965533",
+"doi": "https://doi.org/10.3390/s25010194",
+"title": "Vehicle Target Detection of Autonomous Driving Vehicles in Foggy Environments Based on an Improved YOLOX Network",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7204940132",
+"doi": "https://doi.org/10.1038/s41598-026-68458-x",
+"title": "A nighttime pedestrian detection method based on YOLOv8s with joint image enhancement and network structural optimization",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4402987944",
+"doi": "https://doi.org/10.3390/app14198763",
+"title": "DCW-YOLO: An Improved Method for Surface Damage Detection of Wind Turbine Blades",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7240047321",
+"doi": "https://doi.org/10.59247/csol.v4i2.316",
+"title": "Optimized YOLOv11 Architecture for Accurate Multi-Class Vehicle Detection under Real-World Conditions",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4417507513",
+"doi": "https://doi.org/10.5194/isprs-annals-x-5-w2-2025-137-2025",
+"title": "Navigating the Future: Intelligent Ship Detection through Multisensor Imagery and Deep Learning",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4410698594",
+"doi": "https://doi.org/10.32604/cmc.2025.065238",
+"title": "YOLO-LE: A Lightweight and Efficient UAV Aerial Image Target Detection Model",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4409045420",
+"doi": "https://doi.org/10.3390/drones9040261",
+"title": "High-Precision Landing on a Moving Platform Based on Drone Vision Using YOLO Algorithm",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4406199180",
+"doi": "https://doi.org/10.3390/electronics14020258",
+"title": "Detection of Sealing Surface of Electric Vehicle Electronic Water Pump Housings Based on Lightweight YOLOv8n",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4391752459",
+"doi": "https://doi.org/10.3390/s24041182",
+"title": "Lightweight Vehicle Detection Based on Improved YOLOv5s",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4402047248",
+"doi": "https://doi.org/10.3390/su16177539",
+"title": "Enhancing Sustainable Traffic Monitoring: Leveraging NanoSight\u2013YOLO for Precision Detection of Micro-Vehicle Targets in Satellite Imagery",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4401809091",
+"doi": "https://doi.org/10.1038/s41598-024-70695-x",
+"title": "Enhancing YOLO for occluded vehicle detection with grouped orthogonal attention and dense object repulsion",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7138932799",
+"doi": "https://doi.org/10.3390/wevj17030156",
+"title": "Energy-Aware Floating-Debris Detection for Battery-Powered Electric Unmanned Surface Vehicles: A Lightweight YOLO-Based Method with Embedded Profiling",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4416941826",
+"doi": "https://doi.org/10.3390/info16121064",
+"title": "AVD-YOLO: Active Vision-Driven Multi-Scale Feature Extraction for Enhanced Road Anomaly Detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7164807128",
+"doi": "https://doi.org/10.3390/electronics15122638",
+"title": "RKF-YOLO: A Lightweight Dual-Task Model for Illegal Parking Detection and License Plate Recognition on Edge Devices",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4415491332",
+"doi": "https://doi.org/10.3390/wevj16110591",
+"title": "Research on Small Object Detection in Degraded Visual Scenes: An Improved DRF-YOLO Algorithm Based on YOLOv11",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4413269997",
+"doi": "https://doi.org/10.1038/s41598-025-15975-w",
+"title": "PCPE-YOLO with a lightweight dynamically reconfigurable backbone for small object detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4401329229",
+"doi": "https://doi.org/10.3390/electronics13153089",
+"title": "Lightweight Water Surface Object Detection Network for Unmanned Surface Vehicles",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7132817987",
+"doi": "https://doi.org/10.3934/math.2026211",
+"title": "FCA-YOLO: A small object detection method based on feature attention fusion for UAV remote sensing images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4407143224",
+"doi": "https://doi.org/10.3390/s25030912",
+"title": "RFCS-YOLO: Target Detection Algorithm in Adverse Weather Conditions via Receptive Field Enhancement and Cross-Scale Fusion",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4413359861",
+"doi": "https://doi.org/10.1109/access.2025.3600840",
+"title": "ISDC-YOLO: A Lightweight Small Object Detection Algorithm Based on Inverted Bottleneck and Semantic Detail Fusion Network for UAV Aerial Image",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7160894581",
+"doi": "https://doi.org/10.1109/tgrs.2026.3691833",
+"title": "Semi-Supervised Vehicle Monitoring Framework Employing Distributed Acoustic Sensing Toward Real-World Settings",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W7172270256",
+"doi": "https://doi.org/10.3390/s26154887",
+"title": "LRM-YOLO: A Lightweight YOLOv10n-Based Model for Forest Fire Smoke Detection in UAV Images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7126268366",
+"doi": "https://doi.org/10.1371/journal.pone.0341991",
+"title": "DMS-YOLO: Small target detection algorithm based on YOLOv11",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4412472531",
+"doi": "https://doi.org/10.24200/sci.2025.65648.9602",
+"title": "FYNet: A Novel Architecture for Real-time Vehicle Attributes Detection and Tracking on a Multi Lane Highway",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4415688895",
+"doi": "https://doi.org/10.32604/cmc.2025.072494",
+"title": "MFF-YOLO: A Target Detection Algorithm for UAV Aerial Photography",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7250362985",
+"doi": "https://doi.org/10.3389/fenvs.2026.2026003",
+"title": "Multi-resolution remote sensing landslide detection model based on HES-YOLO",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4399491108",
+"doi": "https://doi.org/10.3390/sym16060716",
+"title": "An Improved Pedestrian Detection Model Based on YOLOv8 for Dense Scenes",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4402865423",
+"doi": "https://doi.org/10.3390/s24196209",
+"title": "SOD-YOLOv8\u2014Enhancing YOLOv8 for Small Object Detection in Aerial Imagery and Traffic Scenes",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4402677080",
+"doi": "https://doi.org/10.3390/electronics13183744",
+"title": "YOLO-TSF: A Small Traffic Sign Detection Algorithm for Foggy Road Scenes",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7161180615",
+"doi": "https://doi.org/10.1109/ojits.2026.3693426",
+"title": "RSO-YOLO: Traffic Sign Detection Method Based on Reparameterization and Shallow Feature Enhancement",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4402768378",
+"doi": "https://doi.org/10.3390/s24186116",
+"title": "Synchronous End-to-End Vehicle Pedestrian Detection Algorithm Based on Improved YOLOv8 in Complex Scenarios",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7241966113",
+"doi": "https://doi.org/10.1371/journal.pone.0362201",
+"title": "MSGCA-YOLO: A nighttime pedestrian detection model combining multi-scale global attention and coordinate attention",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7125600232",
+"doi": "https://doi.org/10.1038/s41598-025-34711-y",
+"title": "An improved UAV image object detection algorithm combining multi-scale feature fusion and receptive-field attention-based convolution",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4390751052",
+"doi": "https://doi.org/10.3390/electronics13020319",
+"title": "Research on Vehicle Detection in Infrared Aerial Images in Complex Urban and Road Backgrounds",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4415482594",
+"doi": "https://doi.org/10.1109/access.2025.3625088",
+"title": "Research on the Construction of Real-Time Vehicle Detection Model Based on YOLOv8-BASW",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7115029022",
+"doi": null,
+"title": "RLD -YOLO: new method for object detection in unmanned aerial vehicle images using YOLOv11 neural network",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4409035648",
+"doi": "https://doi.org/10.3390/app15073795",
+"title": "USD-YOLO: An Enhanced YOLO Algorithm for Small Object Detection in Unmanned Systems Perception",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7212309064",
+"doi": "https://doi.org/10.11591/ijra.v15i3.pp544-552",
+"title": "Spatial-channel reconstruction for efficient multiscale attention in robotic object detection",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4411005414",
+"doi": "https://doi.org/10.1038/s41598-025-03792-0",
+"title": "Traffic sign detection method based on improved YOLOv8",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4392231788",
+"doi": "https://doi.org/10.3390/drones8030084",
+"title": "PVswin-YOLOv8s: UAV-Based Pedestrian and Vehicle Detection for Traffic Management in Smart Cities Using Improved YOLOv8",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4409337907",
+"doi": "https://doi.org/10.3390/drones9040293",
+"title": "RLRD-YOLO: An Improved YOLOv8 Algorithm for Small Object Detection from an Unmanned Aerial Vehicle (UAV) Perspective",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4414556501",
+"doi": "https://doi.org/10.3390/fi17100438",
+"title": "Research on a Dense Pedestrian-Detection Algorithm Based on an Improved YOLO11",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W4414345220",
+"doi": "https://doi.org/10.3390/ai6090229",
+"title": "GLNet-YOLO: Multimodal Feature Fusion for Pedestrian Detection",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4415041348",
+"doi": "https://doi.org/10.1038/s41598-025-19059-7",
+"title": "RSP-YOLOv11n multi-module optimized algorithm for insulator defect detection in UAV images",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4400237776",
+"doi": "https://doi.org/10.3390/jmse12071110",
+"title": "YOLO-Based 3D Perception for UVMS Grasping",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7163015750",
+"doi": "https://doi.org/10.1371/journal.pone.0350328",
+"title": "DSE-YOLO11: Dynamic feature adaptation for key traffic element detection in complex road scenes",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7123358325",
+"doi": "https://doi.org/10.1109/access.2026.3653122",
+"title": "YOLOv11-HNU: Enhanced Unmanned Aerial Vehicle Target Detection Based on Improved YOLOv11",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4411095764",
+"doi": "https://doi.org/10.3390/smartcities8030095",
+"title": "LNT-YOLO: A Lightweight Nighttime Traffic Light Detection Model",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7214221468",
+"doi": "https://doi.org/10.1038/s41598-026-76441-9",
+"title": "YOLO-MAG: an edge-preserving and bilateral dual-gated YOLO11 network for small object detection in UAV aerial imagery",
+"auto": true,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7165929336",
+"doi": "https://doi.org/10.3390/drones10070484",
+"title": "YOLOSO: An Improved YOLO-Based Algorithm for UAV to Detect Small Ground Targets",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7130691214",
+"doi": "https://doi.org/10.1371/journal.pone.0342084",
+"title": "FRCP-YOLO: Road object detection algorithm based on improved YOLOv8n",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4414206223",
+"doi": "https://doi.org/10.3390/s25185731",
+"title": "DTC-YOLO: Multimodal Object Detection via Depth-Texture Coupling and Dynamic Gating Optimization",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4401338626",
+"doi": "https://doi.org/10.3390/electronics13153076",
+"title": "StarCAN-PFD: An Efficient and Simplified Multi-Scale Feature Detection Network for Small Objects in Complex Scenarios",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7236814721",
+"doi": "https://doi.org/10.1007/s44443-026-01395-x",
+"title": "ADMSF-YOLO: structural refinement and prediction-scale reallocation for UAV small-object detection",
+"auto": true,
+"adjudicated": true
+},
+{
+"id": "https://openalex.org/W7163536006",
+"doi": "https://doi.org/10.3390/s26113585",
+"title": "Vehicle Detection in Drone Aerial Views Based on Lightweight YOLOv10-IAD",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4406857539",
+"doi": "https://doi.org/10.1109/access.2025.3534321",
+"title": "VRU-YOLO: A Small Object Detection Algorithm for Vulnerable Road Users in Complex Scenes",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W7157303733",
+"doi": "https://doi.org/10.1007/s10791-026-10109-w",
+"title": "Enhancing small object detection in UAV imagery through edge-preserving context fusion",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4402761149",
+"doi": "https://doi.org/10.3390/s24196181",
+"title": "IV-YOLO: A Lightweight Dual-Branch Object Detection Network",
+"auto": false,
+"adjudicated": false
+},
+{
+"id": "https://openalex.org/W4396920021",
+"doi": "https://doi.org/10.3390/math12101539",
+"title": "MSGC-YOLO: An Improved Lightweight Traffic Sign Detection Model under Snow Conditions",
+"auto": false,
+"adjudicated": false
+}
+]

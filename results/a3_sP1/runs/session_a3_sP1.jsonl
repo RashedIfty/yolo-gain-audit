@@ -1,0 +1,12 @@
+{"run_id": "detrac-v8baseline-s1", "status": "ok", "hours": 0.578, "tail": null}
+{"run_id": "detrac-v8baseline-s2", "status": "ok", "hours": 0.578, "tail": null}
+{"run_id": "detrac-v8baseline-s6", "status": "ok", "hours": 0.546, "tail": null}
+{"run_id": "detrac-v8baseline-s5", "status": "ok", "hours": 0.547, "tail": null}
+{"run_id": "bdd-scratch-baseline-s1", "status": "ok", "hours": 1.146, "tail": null}
+{"run_id": "bdd-scratch-baseline-s2", "status": "ok", "hours": 1.149, "tail": null}
+{"run_id": "bdd-scratch-p2-s5", "status": "ok", "hours": 1.352, "tail": null}
+{"run_id": "bdd-scratch-p2-s4", "status": "ok", "hours": 1.358, "tail": null}
+{"run_id": "bdd-conv36-p2-s2", "status": "ok", "hours": 4.198, "tail": null}
+{"run_id": "bdd-conv36-p2-s1", "status": "ok", "hours": 4.236, "tail": null}
+{"run_id": "detrac-bifpn-s9", "status": "ok", "hours": 0.55, "tail": null}
+{"run_id": "detrac-bifpn-s8", "status": "ok", "hours": 0.539, "tail": null}

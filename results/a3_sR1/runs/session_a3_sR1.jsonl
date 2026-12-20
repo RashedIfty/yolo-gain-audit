@@ -1,0 +1,22 @@
+{"run_id": "bdd-simam-s1", "status": "ok", "hours": 1.093, "tail": null}
+{"run_id": "bdd-cbam-s1", "status": "ok", "hours": 1.096, "tail": null}
+{"run_id": "bdd-simam-s1-f75-k1", "status": "ok", "hours": 0.317, "tail": null}
+{"run_id": "bdd-cbam-s1-f75-k1", "status": "ok", "hours": 0.315, "tail": null}
+{"run_id": "bdd-simam-s1-f75-k2", "status": "ok", "hours": 0.32, "tail": null}
+{"run_id": "bdd-cbam-s1-f75-k2", "status": "ok", "hours": 0.321, "tail": null}
+{"run_id": "bdd-simam-s1-f75-k3", "status": "ok", "hours": 0.324, "tail": null}
+{"run_id": "bdd-cbam-s1-f75-k3", "status": "ok", "hours": 0.324, "tail": null}
+{"run_id": "bdd-simam-s1-f75-k4", "status": "ok", "hours": 0.335, "tail": null}
+{"run_id": "bdd-cbam-s1-f75-k4", "status": "ok", "hours": 0.333, "tail": null}
+{"run_id": "detrac-baseline-s7", "status": "ok", "hours": 0.591, "tail": null}
+{"run_id": "detrac-baseline-s8", "status": "ok", "hours": 0.593, "tail": null}
+{"run_id": "detrac-baseline-s15", "status": "ok", "hours": 0.544, "tail": null}
+{"run_id": "detrac-baseline-s16", "status": "ok", "hours": 0.544, "tail": null}
+{"run_id": "bdd-simam-s5", "status": "ok", "hours": 1.12, "tail": null}
+{"run_id": "bdd-bifpn-s4", "status": "ok", "hours": 1.121, "tail": null}
+{"run_id": "bdd-bifpn-s5", "status": "ok", "hours": 1.049, "tail": null}
+{"run_id": "bdd-p2-s5", "status": "ok", "hours": 1.394, "tail": null}
+{"run_id": "bdd-v8baseline-s3", "status": "ok", "hours": 1.07, "tail": null}
+{"run_id": "bdd-v8baseline-s5", "status": "deferred_time"}
+{"run_id": "bdd-v8baseline-s4", "status": "ok", "hours": 0.952, "tail": null}
+{"run_id": "bdd-v8baseline-s6", "status": "deferred_time"}

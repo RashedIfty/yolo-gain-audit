@@ -1,0 +1,82 @@
+{
+ "row": {
+  "run_id": "bdd-baseline-s23-f75-k1",
+  "priority": "3",
+  "block": "fork",
+  "kind": "fork",
+  "data": "{DATA}/bdd_sub/data.yaml",
+  "dataset": "bdd",
+  "arm": "baseline",
+  "model_yaml": "{CODE}/configs/models/yolo11n-baseline.yaml",
+  "coco_weights": "yolo11n.pt",
+  "init": "coco",
+  "seed": "23",
+  "data_seed": "5201",
+  "deterministic": "0",
+  "epochs": "12",
+  "imgsz": "640",
+  "batch": "32",
+  "workers": "2",
+  "cache": "",
+  "save_period": "2",
+  "eval_epochs": "0",
+  "extras": "0",
+  "eval_every": "4",
+  "keep_epochs": "",
+  "parent": "bdd-baseline-s23",
+  "fork_epoch": "8",
+  "cost": "0.25",
+  "account": "1",
+  "session": "2",
+  "gpu": "0",
+  "order": "4505"
+ },
+ "git": "2d924bee0246",
+ "python": "3.13.16",
+ "transferred": null,
+ "versions": {
+  "ultralytics": "8.3.253",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+ },
+ "train_seconds": 1096.4714155197144,
+ "test_last": {
+  "map": 0.20024662573011018,
+  "map50": 0.36377722435375814,
+  "mp": 0.568289918148617,
+  "mr": 0.35816991570630796,
+  "per_class_map": [
+   0.2072399748446941,
+   0.1263171735331118,
+   0.417840022928044,
+   0.3454433356243557,
+   0.3359216694752228,
+   0.0,
+   0.09128987435673516,
+   0.1085045338507401,
+   0.14107236418770047,
+   0.22883730850049822
+  ]
+ },
+ "test_best_on_val": {
+  "map": 0.20024662573011018,
+  "map50": 0.36377722435375814,
+  "mp": 0.568289918148617,
+  "mr": 0.35816991570630796,
+  "per_class_map": [
+   0.2072399748446941,
+   0.1263171735331118,
+   0.417840022928044,
+   0.3454433356243557,
+   0.3359216694752228,
+   0.0,
+   0.09128987435673516,
+   0.1085045338507401,
+   0.14107236418770047,
+   0.22883730850049822
+  ]
+ },
+ "test_by_epoch": {},
+ "total_seconds": 1230.2055552005768
+}

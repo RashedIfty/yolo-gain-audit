@@ -1,0 +1,1 @@
+{"bdd": {"offset_mean": 0.042, "offset_sd": 0.016, "corr": 0.9998, "n": 85}, "detrac": {"offset_mean": 0.525, "offset_sd": 0.130, "corr": 0.9864, "n": 66}, "detrac_frame": {"offset_mean": 0.121, "offset_sd": 0.054, "corr": 0.9991, "n": 15}}

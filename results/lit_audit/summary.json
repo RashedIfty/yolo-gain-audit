@@ -1,0 +1,18 @@
+{
+ "papers_relevant": 2108,
+ "papers_with_abstract_claim": 483,
+ "claims_total": 564,
+ "claims_in_points": 132,
+ "median_claim_points": 3.8499999999999996,
+ "median_max_claim_any_unit": 4.6,
+ "fulltext_n": 120,
+ "fulltext_seeds": 15,
+ "fulltext_repeated_runs": 12,
+ "fulltext_sd_or_pm": 24,
+ "fulltext_ci": 4,
+ "fulltext_sig_test": 7,
+ "fulltext_random_frame_split": 3,
+ "fulltext_strict_variability": 14,
+ "fulltext_with_claim": 120,
+ "fulltext_any_variability": 37
+}

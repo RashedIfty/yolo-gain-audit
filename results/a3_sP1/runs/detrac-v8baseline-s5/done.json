@@ -1,0 +1,78 @@
+{
+ "row": {
+  "run_id": "detrac-v8baseline-s5",
+  "priority": "4",
+  "block": "replication",
+  "kind": "train",
+  "data": "{DATA}/detrac_seq/data.yaml",
+  "dataset": "detrac",
+  "arm": "v8baseline",
+  "model_yaml": "yolov8n.yaml",
+  "coco_weights": "yolov8n.pt",
+  "init": "coco",
+  "seed": "5",
+  "data_seed": "1005",
+  "deterministic": "0",
+  "epochs": "12",
+  "imgsz": "640",
+  "batch": "32",
+  "workers": "2",
+  "cache": "",
+  "save_period": "2",
+  "eval_epochs": "0",
+  "extras": "0",
+  "eval_every": "4",
+  "keep_epochs": "",
+  "parent": "",
+  "fork_epoch": "",
+  "cost": "0.56",
+  "account": "3",
+  "session": "P1",
+  "gpu": "0",
+  "order": "560",
+  "orig_account": "4",
+  "orig_session": "2",
+  "optimizer": "",
+  "lr0": "",
+  "momentum": ""
+ },
+ "git": "da1b470a2dfd",
+ "python": "3.13.16",
+ "transferred": [
+  355,
+  355
+ ],
+ "versions": {
+  "ultralytics": "8.3.253",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+ },
+ "train_seconds": 1915.7017681598663,
+ "test_last": {
+  "map": 0.6432842978567157,
+  "map50": 0.82852442750349,
+  "mp": 0.8931339698899599,
+  "mr": 0.7623168787626701,
+  "per_class_map": [
+   0.6863165557465859,
+   0.731614618690288,
+   0.5232193248077389,
+   0.6319866921822499
+  ]
+ },
+ "test_best_on_val": {
+  "map": 0.6368715286574019,
+  "map50": 0.8223748002857886,
+  "mp": 0.8924290285680057,
+  "mr": 0.7282212113120793,
+  "per_class_map": [
+   0.6804005002938236,
+   0.7297814642637974,
+   0.5095476624644806,
+   0.6277564876075059
+  ]
+ },
+ "test_by_epoch": {},
+ "total_seconds": 1965.3660588264465
+}

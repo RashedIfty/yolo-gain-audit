@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pt
+datasets/
+results/gt/
+results/tables/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.bbl
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.spl
+.ops/
+release/
+array_audit/

@@ -1,0 +1,24 @@
+# Pre-registered experiment settings. Values marked PILOT are fixed after the Day-0 pilot, then frozen
+# (git tag prereg-v1) before any main run.
+datasets:
+  bdd: "{DATA}/bdd_sub/data.yaml"
+  detrac: "{DATA}/detrac_seq/data.yaml"
+  detrac_frame: "{DATA}/detrac_frame/data.yaml"
+epochs: 12          # fixed by pilot 2026-12
+imgsz: 640          # fixed by pilot 2026-12 (512 if the T4 + 4 vCPU budget needs it)
+batch: 32           # fixed by pilot 2026-12
+workers: 2          # fixed by pilot 2026-12 (two jobs share 4 vCPUs)
+cache: ""          # fixed by pilot 2026-12
+init: coco          # coco | scratch (decided by the literature sample, before main runs)
+save_period: 2      # checkpoints every 4 epochs give test-by-epoch curves for RQ3
+run_hours: 0.9      # fixed by pilot 2026-12: measured wall-clock per training run incl. evaluation
+queue_hours: 10.0   # per GPU per 12 h Kaggle session
+accounts: 4
+sessions_per_account: 3
+gpus_per_session: 2
+modules: [se, cbam, eca, coordatt, simam, ema, bifpn, p2]
+leakage_modules: [cbam, p2]
+fork_points: [0.5, 0.75, 0.9]
+fork_k: 4
+fork_parents_per_dataset: 4
+module_fork_point: 0.75

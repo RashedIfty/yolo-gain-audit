@@ -1,0 +1,10 @@
+{"run_id": "bdd-cbambb-s3", "status": "ok", "hours": 1.177, "tail": null}
+{"run_id": "bdd-cbambb-s2", "status": "ok", "hours": 1.177, "tail": null}
+{"run_id": "bdd-emabb-s5", "status": "ok", "hours": 1.207, "tail": null}
+{"run_id": "bdd-emabb-s4", "status": "ok", "hours": 1.209, "tail": null}
+{"run_id": "bdd-sema-s2", "status": "ok", "hours": 1.391, "tail": null}
+{"run_id": "bdd-sema-s1", "status": "ok", "hours": 1.52, "tail": null}
+{"run_id": "bdd-sp2-s5", "status": "ok", "hours": 5.436, "tail": null}
+{"run_id": "detrac-ema-s9", "status": "deferred_time"}
+{"run_id": "bdd-sp2-s4", "status": "ok", "hours": 6.017, "tail": null}
+{"run_id": "detrac-ema-s8", "status": "deferred_time"}

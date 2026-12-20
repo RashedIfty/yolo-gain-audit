@@ -1,0 +1,78 @@
+{
+ "row": {
+  "run_id": "detrac-eca-s9",
+  "priority": "5",
+  "block": "exploratory_power",
+  "kind": "train",
+  "data": "{DATA}/detrac_seq/data.yaml",
+  "dataset": "detrac",
+  "arm": "eca",
+  "model_yaml": "{CODE}/configs/models/yolo11n-eca.yaml",
+  "coco_weights": "yolo11n.pt",
+  "init": "coco",
+  "seed": "9",
+  "data_seed": "1009",
+  "deterministic": "0",
+  "epochs": "12",
+  "imgsz": "640",
+  "batch": "32",
+  "workers": "2",
+  "cache": "",
+  "save_period": "2",
+  "eval_epochs": "0",
+  "extras": "0",
+  "eval_every": "4",
+  "keep_epochs": "",
+  "parent": "",
+  "fork_epoch": "",
+  "cost": "0.56",
+  "account": "4",
+  "session": "P2",
+  "gpu": "0",
+  "order": "6032",
+  "orig_account": "",
+  "orig_session": "",
+  "optimizer": "",
+  "lr0": "",
+  "momentum": ""
+ },
+ "git": "da1b470a2dfd",
+ "python": "3.13.16",
+ "transferred": [
+  499,
+  502
+ ],
+ "versions": {
+  "ultralytics": "8.3.253",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+ },
+ "train_seconds": 1609.6866364479065,
+ "test_last": {
+  "map": 0.636021160421222,
+  "map50": 0.8238797266208601,
+  "mp": 0.8701492941530046,
+  "mr": 0.753301171405662,
+  "per_class_map": [
+   0.6779466409805694,
+   0.7218270772917221,
+   0.5315641117568118,
+   0.6127468116557846
+  ]
+ },
+ "test_best_on_val": {
+  "map": 0.6296295175721351,
+  "map50": 0.8200745401159648,
+  "mp": 0.8772802723307331,
+  "mr": 0.7357179022991078,
+  "per_class_map": [
+   0.6725889282288902,
+   0.7100768388834642,
+   0.5259080247407156,
+   0.6099442784354705
+  ]
+ },
+ "test_by_epoch": {},
+ "total_seconds": 1657.368501663208
+}

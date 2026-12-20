@@ -1,0 +1,9 @@
+{"run_id": "bdd-v8baseline-s6", "status": "ok", "hours": 1.086, "tail": null}
+{"run_id": "bdd-sbaseline-s3", "status": "ok", "hours": 1.366, "tail": null}
+{"run_id": "detrac-v8baseline-s3", "status": "ok", "hours": 0.514, "tail": null}
+{"run_id": "detrac-ema-s8", "status": "ok", "hours": 0.549, "tail": null}
+{"run_id": "detrac-se-s10", "status": "ok", "hours": 0.543, "tail": null}
+{"run_id": "detrac-ema-s10", "status": "ok", "hours": 0.549, "tail": null}
+{"run_id": "detrac-coordatt-s6", "status": "ok", "hours": 0.464, "tail": null}
+{"run_id": "detrac-ema-s7", "status": "ok", "hours": 0.37, "tail": null}
+{"run_id": "detrac-ema-s9", "status": "ok", "hours": 0.371, "tail": null}
