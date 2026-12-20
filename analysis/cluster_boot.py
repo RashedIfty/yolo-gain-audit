@@ -74,7 +74,7 @@ def merge():
     f2 = lambda x: f"{x:+.2f}"
     with open(ROOT / "paper/tables/modules.tex", "w") as f:      # same format as analysis/final.py
         for ds, lab in (("bdd", "BDD100K"), ("detrac", "UA-DETRAC")):
-            f.write(f"\\multicolumn{{7}}{{l}}{{\\emph{{{lab}}} (baseline {R['noise'][ds]['mean']:.2f}, $n={R['noise'][ds]['n']}$)}}\\\\\n")
+            f.write(f"\\multicolumn{{7}}{{l}}{{{lab} (baseline {R['noise'][ds]['mean']:.2f}, $n={R['noise'][ds]['n']}$)}}\\\\\n")
             for r in R["modules"][ds]:
                 f.write(f"{NAMES[r['arm']]} & {r['n']} & {f2(r['delta'])} & [{f2(r['ci_seed'][0])}, {f2(r['ci_seed'][1])}] & "
                         f"[{f2(r['ci_hier'][0])}, {f2(r['ci_hier'][1])}] & {('$<$0.001' if r['holm'] < 0.001 else format(r['holm'], '.3f'))} & {r['verdict']}\\\\\n")

@@ -106,7 +106,8 @@
     "tost_p": 9.544281507645787e-06,
     "params": null,
     "holm": 1.0,
-    "verdict": "equivalent"
+    "verdict": "equivalent",
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "cbam",
@@ -125,7 +126,8 @@
     "tost_p": 0.002699779068278026,
     "params": null,
     "holm": 1.0,
-    "verdict": "equivalent"
+    "verdict": "equivalent",
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "eca",
@@ -143,8 +145,9 @@
     ],
     "tost_p": 3.847967469852531e-06,
     "params": null,
-    "holm": 0.5452521965266227,
-    "verdict": "equivalent"
+    "holm": 1.0,
+    "verdict": "equivalent",
+    "holm_per_dataset": 0.5452521965266227
    },
    {
     "arm": "coordatt",
@@ -163,7 +166,8 @@
     "tost_p": 0.00020209639680034367,
     "params": null,
     "holm": 1.0,
-    "verdict": "equivalent"
+    "verdict": "equivalent",
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "simam",
@@ -182,7 +186,8 @@
     "tost_p": 4.565288475559415e-05,
     "params": null,
     "holm": 1.0,
-    "verdict": "equivalent"
+    "verdict": "equivalent",
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "ema",
@@ -200,8 +205,9 @@
     ],
     "tost_p": 1.4526002103161164e-16,
     "params": null,
-    "holm": 0.032441626653582085,
-    "verdict": "different"
+    "holm": 0.06951777140053304,
+    "verdict": "equivalent",
+    "holm_per_dataset": 0.032441626653582085
    },
    {
     "arm": "bifpn",
@@ -219,8 +225,9 @@
     ],
     "tost_p": 0.0008530664995762809,
     "params": null,
-    "holm": 0.05069787066926834,
-    "verdict": "equivalent"
+    "holm": 0.1098453864500814,
+    "verdict": "equivalent",
+    "holm_per_dataset": 0.05069787066926834
    },
    {
     "arm": "p2",
@@ -238,8 +245,9 @@
     ],
     "tost_p": 0.9999418718049683,
     "params": null,
-    "holm": 0.00040314012574902775,
-    "verdict": "different"
+    "holm": 0.0008062802514980555,
+    "verdict": "different",
+    "holm_per_dataset": 0.00040314012574902775
    }
   ],
   "detrac": [
@@ -264,7 +272,8 @@
     "ci_hier_image": [
      -0.22562112669107487,
      0.6635456609858087
-    ]
+    ],
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "cbam",
@@ -282,12 +291,13 @@
     ],
     "tost_p": 0.6343818364372982,
     "params": null,
-    "holm": 0.6862667931176734,
+    "holm": 1.0,
     "verdict": "inconclusive",
     "ci_hier_image": [
      -1.241499009711419,
      -0.004204653088585389
-    ]
+    ],
+    "holm_per_dataset": 0.6862667931176734
    },
    {
     "arm": "eca",
@@ -310,7 +320,8 @@
     "ci_hier_image": [
      -0.8275111938992193,
      0.23788900053849413
-    ]
+    ],
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "coordatt",
@@ -333,7 +344,8 @@
     "ci_hier_image": [
      -0.28281290535918796,
      0.6450696437538876
-    ]
+    ],
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "simam",
@@ -356,7 +368,8 @@
     "ci_hier_image": [
      -0.29491478440856783,
      0.7254733004017574
-    ]
+    ],
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "ema",
@@ -379,7 +392,8 @@
     "ci_hier_image": [
      -0.48501676623151857,
      0.7292909943402803
-    ]
+    ],
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "bifpn",
@@ -402,7 +416,8 @@
     "ci_hier_image": [
      -0.34540390635138335,
      0.7095432451835049
-    ]
+    ],
+    "holm_per_dataset": 1.0
    },
    {
     "arm": "p2",
@@ -420,12 +435,13 @@
     ],
     "tost_p": 0.9895214618926721,
     "params": null,
-    "holm": 0.0404930431606508,
-    "verdict": "different",
+    "holm": 0.0708628255311389,
+    "verdict": "inconclusive",
     "ci_hier_image": [
      -2.473234963594468,
      -0.8047133641370612
-    ]
+    ],
+    "holm_per_dataset": 0.0404930431606508
    }
   ]
  },
@@ -742,5 +758,6 @@
   "B": 2000,
   "n_sequences": 20,
   "n_images": 2723
- }
+ },
+ "holm_family": "all 16 module comparisons (8 modules x 2 datasets), as pre-specified"
 }

@@ -85,8 +85,12 @@ for ds in ("bdd", "detrac"):
                          ci_hier=list(np.quantile(boot[m], [0.025, 0.975])), tost_p=S.tost(bv, x, 0.5),
                          params=None))
     for r, h in zip(rows, S.holm([r["p"] for r in rows])):
-        r["holm"] = float(h); r["verdict"] = "different" if h < 0.05 else ("equivalent" if r["tost_p"] < 0.05 else "inconclusive")
+        r["holm_per_dataset"] = float(h)      # sensitivity check: correction within one dataset
     R["modules"][ds] = rows
+# pre-specified analysis plan: Holm correction across all 8 modules x 2 datasets (16 tests)
+_all = [r for ds in ("bdd", "detrac") for r in R["modules"][ds]]
+for r, h in zip(_all, S.holm([r["p"] for r in _all])):
+    r["holm"] = float(h); r["verdict"] = "different" if h < 0.05 else ("equivalent" if r["tost_p"] < 0.05 else "inconclusive")
 
 # ---------------- slices (BDD): seed SD of mAP within time-of-day / weather slices ----------------
 att = {r["image"]: r for r in csv.DictReader(open(ROOT / "results/gt/data/bdd_sub/attributes.csv")) if r["split"] == "test"}
@@ -190,7 +194,7 @@ json.dump(R, open(OUT / "final.json", "w"), indent=1, default=float)
 f2 = lambda x: f"{x:+.2f}"
 with open(TEX / "modules.tex", "w") as f:
     for ds, lab in (("bdd", "BDD100K"), ("detrac", "UA-DETRAC")):
-        f.write(f"\\multicolumn{{7}}{{l}}{{\\emph{{{lab}}} (baseline {R['noise'][ds]['mean']:.2f}, $n={R['noise'][ds]['n']}$)}}\\\\\n")
+        f.write(f"\\multicolumn{{7}}{{l}}{{{lab} (baseline {R['noise'][ds]['mean']:.2f}, $n={R['noise'][ds]['n']}$)}}\\\\\n")
         for r in R["modules"][ds]:
             f.write(f"{NAMES[r['arm']]} & {r['n']} & {f2(r['delta'])} & [{f2(r['ci_seed'][0])}, {f2(r['ci_seed'][1])}] & "
                     f"[{f2(r['ci_hier'][0])}, {f2(r['ci_hier'][1])}] & {('$<$0.001' if r['holm'] < 0.001 else format(r['holm'], '.3f'))} & {r['verdict']}\\\\\n")
