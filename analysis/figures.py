@@ -57,7 +57,7 @@ for ds, ls in (("bdd", "--"), ("detrac", "-")):
     a.axvline(R["noise"][ds]["mde"]["5"], color=ACC, ls=ls, lw=1.2, label=f"MDE at 5 seeds, {DSN[ds]} ({R['noise'][ds]['mde']['5']:.2f})")
 a.axvline(np.median(claims), color=NEG, lw=1.2, label=f"median claim ({np.median(claims):.1f})")
 a.set_xlabel("gain claimed in abstract (points; values above 20 shown at 20)"); a.set_ylabel("papers")
-a.set_title(f"(c) {len(claims)} published claims"); a.legend(frameon=False, loc="upper right")
+a.set_title(f"(c) {len(claims)} published claims"); a.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.58, 1.0))
 save(fig, "fig2_noise_vs_claims")
 
 # Fig 3: module effects, one row per dataset, verdict in a right-hand column
@@ -119,9 +119,9 @@ if LSF.exists():
     est = [ls["estimate"][k] for k in arms]; lo = [ls["ci"][k][0] for k in arms]; hi = [ls["ci"][k][1] for k in arms]
     b.bar(np.arange(len(arms)), est, 0.5, color=NEG, yerr=[np.subtract(est, lo), np.subtract(hi, est)], capsize=3, ecolor=INK, error_kw=dict(lw=0.8))
     b.scatter(np.arange(len(arms)), [lk[k]["delta"] for k in arms], marker="_", s=260, color=INK, zorder=3, label="own test sets (a)")
-    for i, e in enumerate(est): b.text(i + 0.3, e, f"+{e:.1f}", va="center", fontsize=8, fontweight="bold")
-    b.set_xticks(np.arange(len(arms))); b.set_xticklabels([NAMES[k] for k in arms]); b.set_ylim(0, 24)
-    b.set_ylabel("inflation (points)"); b.legend(frameon=False, loc="upper right", fontsize=7.5)
+    for i, (e, h) in enumerate(zip(est, hi)): b.text(i, h + 0.6, f"+{e:.1f}", ha="center", va="bottom", fontsize=8, fontweight="bold")
+    b.set_xticks(np.arange(len(arms))); b.set_xticklabels([NAMES[k] for k in arms]); b.set_ylim(0, 28)
+    b.set_ylabel("inflation (points)"); b.legend(frameon=False, loc="upper center", fontsize=7.5)
     b.set_title(f"(b) {ls['n_common_frames']} identical test frames", fontsize=9)
 fig.tight_layout()
 save(fig, "fig6_leakage")

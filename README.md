@@ -4,6 +4,15 @@ Code, run outputs and analysis.
 
 An audit of plug-in module gains, protocol freedom and run-to-run noise for YOLO11n on BDD100K and UA-DETRAC.
 
+## Minimum detectable effect calculator
+How large must a gain be before your seeds can detect it? `tools/mde_calculator.py` takes the seed-to-seed SD of your metric (or one of the noise floors measured here) and reports, for each number of seeds per arm, the significance cutoff, the minimum detectable effect (80% power, exact noncentral t), and the expected inflation from reporting the best of n seeds. With `--delta` it also gives the seeds per arm needed to detect that gain.
+```
+python tools/mde_calculator.py --dataset bdd100k                 # YOLO11n noise floor on BDD100K (SD 0.106)
+python tools/mde_calculator.py --dataset ua-detrac --delta 0.5   # seeds needed for a 0.5-point gain on UA-DETRAC
+python tools/mde_calculator.py --sd 0.25 --seeds 3 5 10          # your own noise floor
+```
+It needs only `numpy` and `scipy`.
+
 ## Layout
 | Path | Contents |
 |---|---|
@@ -12,6 +21,7 @@ An audit of plug-in module gains, protocol freedom and run-to-run noise for YOLO
 | `manifests/` | Run matrix (`runs.csv`), its generator (`make_manifest.py`) and the retry scheduler (`make_retry.py`) |
 | `kaggle/session.py` | Session driver: runs one slice of the manifest on a Kaggle session with two T4 GPUs |
 | `analysis/` | Statistics (`stats.py`, validated by `sim_check.py`), image-level match tables (`image_level.py`), final analysis (`final.py`), exploratory controls (`post_reset.py`), completeness check (`check_complete.py`), figures, number macros, literature audit (`lit_audit.py`) |
+| `tools/mde_calculator.py` | Minimum detectable effect calculator (see above) |
 | `tools/make_release.py` | Builds the public packages (masks user names in run metadata; leaves out weights, images, labels) |
 | `results/` | Per-run outputs (`a<batch>_s<session>/runs/<run_id>/done.json`, `preds_last.json.gz`), split lists (`splits/`), literature-audit data, final results (`final/`) |
 
