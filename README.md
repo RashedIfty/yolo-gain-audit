@@ -10,10 +10,10 @@ An audit of plug-in module gains, protocol freedom and run-to-run noise for YOLO
 | `src/` | Modules (`modules.py`), model YAML builder (`build_models.py`), data preparation (`prep_bdd.py`, `prep_detrac.py`), single-run job runner (`run_job.py`) |
 | `configs/` | Frozen experiment settings (`exp.yaml`) and the generated model YAMLs |
 | `manifests/` | Run matrix (`runs.csv`), its generator (`make_manifest.py`) and the retry scheduler (`make_retry.py`) |
-| `kaggle/session.py` | Session driver: runs one account/session slice of the manifest on 2×T4 |
+| `kaggle/session.py` | Session driver: runs one slice of the manifest on a Kaggle session with two T4 GPUs |
 | `analysis/` | Statistics (`stats.py`, validated by `sim_check.py`), image-level match tables (`image_level.py`), final analysis (`final.py`), exploratory controls (`post_reset.py`), completeness check (`check_complete.py`), figures, number macros, literature audit (`lit_audit.py`) |
-| `tools/make_release.py` | Builds the public packages (masks Kaggle account names in run metadata; leaves out weights, images, labels) |
-| `results/` | Per-run outputs (`a<account>_s<session>/runs/<run_id>/done.json`, `preds_last.json.gz`), split lists (`splits/`), literature-audit data, final results (`final/`) |
+| `tools/make_release.py` | Builds the public packages (masks user names in run metadata; leaves out weights, images, labels) |
+| `results/` | Per-run outputs (`a<batch>_s<session>/runs/<run_id>/done.json`, `preds_last.json.gz`), split lists (`splits/`), literature-audit data, final results (`final/`) |
 
 ## Reproduce
 ```
@@ -34,9 +34,9 @@ make release    # rebuild the public packages in release/
 Unzip all packages into the same folder; the prediction zips add `results/a*_s*/runs/*/preds_last.json.gz` next to the metadata. `SHA256SUMS` and `SHA256SUMS-predictions` list the hashes of every file. Checkpoint weights are not included.
 `make figures` and `make numbers` write the figures, LaTeX tables and number macros used in the article to `paper/`. The manuscript itself is not part of this repository, so `make paper` applies only to the authors' working copy.
 
-## Training runs (Kaggle, 4 accounts × 3 sessions × 2 T4 GPUs)
+## Training runs (Kaggle sessions with two T4 GPUs)
 1. Prepare data on a CPU session: `src/prep_bdd.py` and `src/prep_detrac.py` (seed 20261215). BDD100K images came from the `marquis03/bdd100k` mirror with labels from `solesensei/solesensei_bdd100k`; UA-DETRAC from `bratjay/ua-detrac-orig`.
-2. Run `python kaggle/session.py --account A --session S --data_root <prepared data>` in a GPU session (Ultralytics 8.3.253).
+2. Run `python kaggle/session.py --account A --session S --data_root <prepared data>` in a GPU session, where `A` and `S` select a slice of the manifest (Ultralytics 8.3.253).
 3. Re-run failures once with `manifests/make_retry.py` (same manifest rows).
 
 Main runs vary both `seed` and `data_seed`. In the pinned Ultralytics 8.3.253, `seed` alone does not change data order or worker augmentation streams (see `tests/smoke.py`), so `run_job.py` replaces the library's hard-coded data-loader seed. Upstream fixed this in 8.4.124 (PR #25815, August 2026); the pin is kept because it matches the versions used in the audited literature.
