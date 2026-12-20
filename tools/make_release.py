@@ -32,6 +32,7 @@ def tree(rel: str, skip=lambda p: False):
         if p.is_file() and "__pycache__" not in p.parts and p.name != ".DS_Store" and not skip(p):
             put(p, str(p.relative_to(ROOT)))
 
+_old_sums = (OUT / "SHA256SUMS-predictions").read_text() if (OUT / "SHA256SUMS-predictions").exists() else None
 if OUT.exists(): shutil.rmtree(OUT)
 preds = []
 for f in ("README.md", "Makefile", "requirements.txt", "VERSION", ".gitignore", "LICENSE", "CITATION.cff"):
@@ -62,7 +63,10 @@ for src, rel in (*[(ROOT / f"results/gt/data/bdd_sub/splits/{s}.txt", f"results/
 # predictions: no paths inside are expected; verify rather than assume, and record their hashes in the code package
 for p in preds:
     assert not MASK.search(gzip.open(p, "rt").read(4096)), p
-(OUT / "SHA256SUMS-predictions").write_text("".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(ROOT)}\n" for p in preds))
+if preds:
+    (OUT / "SHA256SUMS-predictions").write_text("".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(ROOT)}\n" for p in preds))
+elif _old_sums:   # predictions archived on Zenodo and removed locally: keep the published hash list
+    (OUT / "SHA256SUMS-predictions").write_text(_old_sums)
 
 files = [p for p in sorted(OUT.rglob("*")) if p.is_file()]
 (OUT / "SHA256SUMS").write_text("".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(OUT)}\n" for p in files))
